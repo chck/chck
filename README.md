@@ -12,13 +12,13 @@
   <br>
 
   <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-476%20hrs%2013%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-477%20hrs%208%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 3,824 Contributions in the Year 2026
+> 🏆 3,832 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -51,44 +51,44 @@ Sunday                   2465 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    26 hrs 7 mins       ██████████████████░░░░░░░   72.93 % 
-Markdown                 5 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
-HTML                     1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
-Rust                     57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-C                        37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+Other                    22 hrs 39 mins      ██████████████████░░░░░░░   73.13 % 
+Markdown                 4 hrs 56 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
+HTML                     1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.05 % 
+Rust                     57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
+Bash                     16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
 
 🔥 Editors: 
-Chrome                   20 hrs 2 mins       ██████████████░░░░░░░░░░░   55.92 % 
-Claude Code              12 hrs 59 mins      █████████░░░░░░░░░░░░░░░░   36.26 % 
-Codex CLI                1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
-Obsidian                 28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
-Opencode Cli             11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Chrome                   16 hrs 42 mins      ██████████████░░░░░░░░░░░   54.36 % 
+Claude Code              11 hrs 54 mins      ██████████░░░░░░░░░░░░░░░   38.75 % 
+Codex CLI                1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
+Obsidian                 28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
+Opencode Cli             10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 22 mins (42.91%)
+⏱ AI Coding Time: 13 hrs 37 mins (44.34%)
 
-✍️ 2,962 lines written by AI, 4 lines written by hand (99.87% AI-written)
+✍️ 2,426 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 9,290,963 Input Tokens, 1,272,406 Output Tokens
+🔤 7,634,129 Input Tokens, 1,163,028 Output Tokens
 
-💵 $92.89 Estimated AI Cost This Week
+💵 $87.22 Estimated AI Cost This Week
 
-🧠 267 AI Sessions, 1037 AI Prompts
+🧠 236 AI Sessions, 949 AI Prompts
 
-GPT                      1,663 lines         █████████████░░░░░░░░░░░░   53.23 % 
-Sonnet                   1,456 lines         ████████████░░░░░░░░░░░░░   46.61 % 
-Gemini                   5 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+GPT                      1,531 lines         ███████████████░░░░░░░░░░   59.16 % 
+Sonnet                   1,052 lines         ██████████░░░░░░░░░░░░░░░   40.65 % 
+Gemini                   5 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.87% of written lines came from AI
-📚 Verbose Prompter — average 4,059 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 3,517 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.13% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -108,7 +108,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/chck/chck/main/assets/bar_graph.png)
 
 
- Last Updated on 2026-11-28 07:55 UTC
+ Last Updated on 2026-11-29 07:25 UTC
 <!--END_SECTION:waka-->
 </details>
 
